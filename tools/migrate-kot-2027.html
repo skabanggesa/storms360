@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>STORMS360 | Migrasi KOT-2027</title>
+<style>
+body{font:15px/1.55 system-ui,sans-serif;background:#f1f5f9;color:#172033;margin:0;padding:24px}.wrap{max-width:850px;margin:auto;background:white;border:1px solid #dbe3ee;border-radius:16px;padding:24px;box-shadow:0 8px 30px #0f172a10}h1{margin-top:0}.muted{color:#64748b}.warn{background:#fff7ed;border:1px solid #fed7aa;padding:14px;border-radius:10px}.ok{color:#166534}.bad{color:#b91c1c}button{padding:12px 18px;border:0;border-radius:9px;background:#1d4ed8;color:white;font-weight:700;cursor:pointer;margin:8px 8px 8px 0}button:disabled{opacity:.5;cursor:not-allowed}#log{white-space:pre-wrap;background:#0f172a;color:#e2e8f0;padding:16px;border-radius:10px;min-height:120px;margin-top:16px}.steps{padding-left:20px}
+</style></head>
+<body><main class="wrap">
+<h1>STORMS360 — Migrasi Data Kejohanan</h1>
+<p><strong>Sumber:</strong> <code>KOT-2027</code> &nbsp;→&nbsp; <strong>Destinasi:</strong> <code>kot-2027</code></p>
+<div class="warn"><strong>Perhatian keselamatan</strong><br>Alat ini hanya menyalin data yang belum wujud. Ia tidak memadam atau mengubah dokumen sumber, tidak mengubah dokumen utama kejohanan, kategori, acara atau tetapan peserta. Jika dokumen destinasi sudah wujud, ia akan dilangkau dan dilaporkan.</div>
+<ol class="steps"><li>Log masuk menggunakan akaun Admin STORMS360 pada domain yang sama.</li><li>Tekan <em>Semak dahulu</em> untuk menyemak sumber dan destinasi tanpa menulis data.</li><li>Jika laporan semakan bersih, tekan <em>Jalankan migrasi</em>.</li></ol>
+<p id="identity" class="muted">Menyemak sesi log masuk…</p>
+<button id="preview">SEMAK DAHULU</button><button id="run" disabled>JALANKAN MIGRASI</button>
+<div id="log">Belum ada pemeriksaan.</div>
+<p class="muted">Selepas migrasi, uji dropdown Guru Sukan. Jangan padam koleksi lama sehingga semua ujian selesai.</p>
+</main><script type="module" src="./migrate-kot-2027.js"></script></body></html>
